@@ -1,0 +1,70 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Pyenv
+.python-version
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Audio / data artifacts (ignore large audio, datasets, outputs, and models)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+/data/
+/outputs/
+/models/
+*.h5
+*.pt
+*.ckpt
+*.pkl
+
+# Environment files
+.env
+.env.*
+
+# Databases
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# Mypy
+.mypy_cache/
+
