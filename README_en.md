@@ -92,7 +92,7 @@ Note: The current code uses `recognize_google` from `speech_recognition` which p
 ---
 
 ## Version
-- 1.0 — Proof of Concept (March 2026)
+- 1.0 — Proof of Concept (september 2025)
 
 ---
 
@@ -101,7 +101,3 @@ Note: The current code uses `recognize_google` from `speech_recognition` which p
   - Adding fuzzy matching or normalization of recognized text.
   - Using local/offline speech models (e.g., VOSK) to avoid sending audio off-device.
   - Supporting different phrase variants or configurable phrases per user.
-
----
-
-File created: README_en.md
